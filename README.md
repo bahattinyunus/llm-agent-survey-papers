@@ -1,8 +1,5 @@
 # The Rise and Potential of Large Language Model Based Agents: A Survey
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 🔥 **Must-read papers for LLM-based agents.**
 
 🏃 **Coming soon: Add one-sentence intro to each paper.**
